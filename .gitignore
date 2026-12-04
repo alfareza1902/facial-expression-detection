@@ -13,3 +13,5 @@ data/fer2013/*.csv
 
 # Model hasil training (buat ulang dengan src/train_model.py)
 models/*.h5
+data/fer2013/train/
+data/fer2013/val/
